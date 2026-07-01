@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1400" role="img" aria-label="Stylized model silhouette">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1021" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b1021" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f1ff"/>
+      <stop offset="45%" stop-color="#a8b6ff"/>
+      <stop offset="100%" stop-color="#3e62ff"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f2342"/>
+      <stop offset="100%" stop-color="#090b16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#9bb6ff" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#9bb6ff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#9bb6ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="1400" fill="url(#bg)"/>
+  <ellipse cx="450" cy="620" rx="220" ry="430" fill="url(#glow)"/>
+
+  <g transform="translate(0 40)">
+    <path d="M447 165c-46 0-83 37-83 83 0 31 18 59 45 73-2 21-8 43-18 61-15 28-41 52-67 83-26 31-52 76-61 127-8 46-2 101 14 152 18 57 49 104 84 142 46 50 103 83 153 83s107-33 153-83c35-38 66-85 84-142 16-51 22-106 14-152-9-51-35-96-61-127-26-31-52-55-67-83-10-18-16-40-18-61 27-14 45-42 45-73 0-46-37-83-83-83h-75z" fill="url(#body)"/>
+    <path d="M404 245c0-25 20-45 45-45h2c25 0 45 20 45 45v45c0 25-20 45-45 45h-2c-25 0-45-20-45-45v-45z" fill="url(#rim)"/>
+    <path d="M381 385c34 27 86 40 117 40s83-13 117-40c6 24 17 46 34 68 22 28 44 48 56 78 15 38 20 89 14 136-6 47-24 89-47 126-35 57-86 96-174 96s-139-39-174-96c-23-37-41-79-47-126-6-47-1-98 14-136 12-30 34-50 56-78 17-22 28-44 34-68z" fill="#13182b"/>
+    <path d="M368 435c41 30 116 49 163 49s122-19 163-49c-9 45-31 83-57 117-28 37-52 68-58 113-6 39 2 80 18 123 18 48 42 90 53 124 7 23 9 46 4 69-17 84-71 123-143 123s-126-39-143-123c-5-23-3-46 4-69 11-34 35-76 53-124 16-43 24-84 18-123-6-45-30-76-58-113-26-34-48-72-57-117z" fill="url(#body)"/>
+    <path d="M306 754c-13 70-3 141 27 205 21 44 51 81 88 112 5 4 11 8 17 11-25-65-34-118-27-171 8-66 37-127 73-178 20-28 39-54 49-82 11-29 11-59 1-88-30 8-70 13-100 13s-70-5-100-13c-14 27-22 66-28 91z" fill="url(#rim)" opacity="0.18"/>
+    <circle cx="450" cy="265" r="66" fill="url(#rim)" opacity="0.18"/>
+  </g>
+</svg>
